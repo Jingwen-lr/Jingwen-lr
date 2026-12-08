@@ -18,24 +18,11 @@ Used in university courses, so it needs a course login. I led the engineering.
 - It remembers what each student has and hasn't understood, and suggests what to review next.
 - Chapters include AI-generated videos and 3D practice labs.
 
-## Can I see the code?
+## Code
 
-Both products belong to my employer, so their code is private. To show how I write code, I rebuild individual pieces from scratch as small public projects. They use public data and contain nothing from work.
+Both products belong to my employer, so their code is private. My public projects are pieces I rebuilt from scratch on public data, with nothing from work in them.
 
-| What the product does | Where to see it working | Code you can read |
-|---|---|---|
-| Lets ChatGPT and Claude search a library, only after the owner signs in and approves it | Thinker's ChatGPT and Claude plugin | [library-mcp](https://github.com/Jingwen-lr/library-mcp) |
-| Finds the right passage for a question, and measures how often it gets it right | Every Thinker answer shows its source | [library-mcp](https://github.com/Jingwen-lr/library-mcp) (the `evals` folder) |
-| Several AI agents hold one conversation, and an AI moderator decides who speaks next | [Debate](https://thinker.aristai.io/debate) and [Panel](https://thinker.aristai.io/panel) | Private |
-| An assistant that takes actions for you: searches, reads, drafts documents | The assistant inside [Thinker](https://thinker.aristai.io) | Private |
-| Remembers each student's progress, and teachers approve what the AI does before it goes live | [AI eTextbook](https://ebook.aristai.io) (course login) | Private |
-| A voice tutor you can talk to out loud | [AI eTextbook](https://ebook.aristai.io) (course login) | Private |
-
-I am happy to walk through any of the private parts in an interview.
-
-## Public project
-
-**[library-mcp](https://github.com/Jingwen-lr/library-mcp)**: lets an AI assistant like Claude or ChatGPT search your documents, but only after you sign in and choose what it may see. It also tests its own search on 60 questions: it finds the right passage 77% of the time, against 60% for plain keyword search.
+**[library-mcp](https://github.com/Jingwen-lr/library-mcp)**: lets an AI assistant like Claude or ChatGPT search your documents, but only after you sign in and choose what it may see. This is how Thinker's ChatGPT and Claude plugin works. It also tests its own search on 60 questions: it finds the right passage 77% of the time, against 60% for plain keyword search.
 
 ## Contact
 
