@@ -10,9 +10,9 @@ Open to everyone, no sign-up. I built it alone, from the first line of code.
 - A professor uploads papers, lectures and recordings, and Thinker turns them into an AI teaching assistant that answers in their voice and shows which source each answer came from.
 - It also works inside ChatGPT and Claude as a plugin.
 
-### 2. [AI eTextbook](https://ebook.aristai.io): a textbook with a tutor inside
+### 2. AI eTextbook: a textbook with a tutor inside
 
-Used in university courses, so it needs a course login. I led the engineering.
+Used in university courses by 5,000+ students. It sits behind a course login, so I demo it live on request. I led the engineering.
 
 - Students ask the book questions by text or by voice, in English, Spanish or Chinese.
 - It remembers what each student has and hasn't understood, and suggests what to review next.
