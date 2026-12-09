@@ -20,9 +20,9 @@ Used in university courses, so it needs a course login. I led the engineering.
 
 ## Code
 
-Both products belong to my employer, so their code is private. My public projects are pieces I rebuilt from scratch on public data, with nothing from work in them.
+Both products belong to my employer, so their code is private. My public projects are separate from my job: my own code, on public data.
 
-**[library-mcp](https://github.com/Jingwen-lr/library-mcp)**: lets an AI assistant like Claude or ChatGPT search your documents, but only after you sign in and choose what it may see. This is how Thinker's ChatGPT and Claude plugin works. It also tests its own search on 60 questions: it finds the right passage 77% of the time, against 60% for plain keyword search.
+**[library-mcp](https://github.com/Jingwen-lr/library-mcp)**: lets an AI assistant like Claude or ChatGPT search your documents, but only after you sign in and choose what it may see. It also tests its own search on 60 questions: it finds the right passage 77% of the time, against 60% for plain keyword search.
 
 **[global-talent-jobs](https://github.com/Jingwen-lr/global-talent-jobs)**: an open database of job postings for international job seekers. Every hour it reads postings straight from companies' own career pages, cleans them up, and makes them searchable through a free API. Written in Go, runs on Kubernetes.
 
