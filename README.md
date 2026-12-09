@@ -24,6 +24,10 @@ Both products belong to my employer, so their code is private. My public project
 
 **[library-mcp](https://github.com/Jingwen-lr/library-mcp)**: lets an AI assistant like Claude or ChatGPT search your documents, but only after you sign in and choose what it may see. This is how Thinker's ChatGPT and Claude plugin works. It also tests its own search on 60 questions: it finds the right passage 77% of the time, against 60% for plain keyword search.
 
+**[global-talent-jobs](https://github.com/Jingwen-lr/global-talent-jobs)** (in progress): an open database of job postings for international job seekers. Every hour it reads postings straight from companies' own career pages, cleans them up, and makes them searchable through a free API. Written in Go, runs on Kubernetes.
+
+**[harness-ants-team](https://github.com/Jingwen-lr/harness-ants-team)**: the setup I use to build software with AI agents. One agent pins down the requirement, one writes the code, one reviews it, and one tests the result like a first-time user.
+
 ## Contact
 
 [LinkedIn](https://linkedin.com/in/jingwen-hu-46100b321)
